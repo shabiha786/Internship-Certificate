@@ -29,10 +29,5 @@ Internship-Certificate/
 ## Accessing the Certificates
 Select the **View PDF** link beside a program to open it in the GitHub viewer. To keep a copy, use the **Download** option on the file page.
 
-## Adding a New Certificate
-1. Upload the PDF to this repository.
-2. Add a new row to the **Certificates** table above.
-3. In the link, replace spaces in the file name with `%20`.
-
 ## Contact
 GitHub: [github.com/shabiha786](https://github.com/shabiha786)
